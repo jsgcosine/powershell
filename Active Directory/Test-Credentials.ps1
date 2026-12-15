@@ -29,3 +29,4 @@ if ($null -eq $domain.name) {
     Write-Host "Successfully authenticated with domain $domain.name"
 }
 
+Get-OwaVirtualDirectory | Set-OwaVirtualDirectory -InternalDownloadHostName "mail.hoffmaster.com" -ExternalDownloadHostName "hybrid.hoffmaster.com"
